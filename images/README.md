@@ -2,7 +2,7 @@
 
 Hardware photographs will be added here as documentation is finalized.
 
-Recommended image filenames (referenced cleanly from the main project portfolio):
+ image filenames (referenced cleanly from the main project portfolio):
 
 - `images/hardware-prototype-overview.jpg` — Complete Arduino UNO, HC-SR04, LEDs, and relay bench setup
 - `images/tank-sensor-mounting.jpg` — Rigid perpendicular mounting of HC-SR04 above the water tank
