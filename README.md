@@ -221,7 +221,15 @@ Overfill detection inspects `correctedDistance <= OVERFILL_THRESHOLD_CM` (`23.0 
 
 ## 25. Project Photographs and Diagrams
 
-Hardware assembly, wiring, and tank mounting photographs are pending upload to [images/](images/README.md). Architecture and logic diagrams are available in [docs/architecture.md](docs/architecture.md).
+Architecture and logic diagrams are available in [docs/architecture.md](docs/architecture.md). Hardware installation and prototype photographs are stored in [images/](images/README.md):
+
+| Tank Sensor Mounting | Tank Cable Routing | Enclosure Internal Wiring |
+| :---: | :---: | :---: |
+| ![HC-SR04 Mounted Under Tank Lid](images/tank-lid-sensor-mounting.jpg) | ![Overhead Tank Cable Routing](images/tank-exterior-cable-routing.jpg) | ![Controller Internal Wiring](images/enclosure-internal-wiring.jpg) |
+
+| Controller Powered On | Controller Front Panel |
+| :---: | :---: |
+| ![Controller Enclosure Powered On](images/controller-enclosure-powered-on.jpg) | ![Controller Enclosure Front View](images/controller-enclosure-front-view.jpg) |
 
 ## License
 
